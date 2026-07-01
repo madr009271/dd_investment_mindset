@@ -1,0 +1,19 @@
+# LINE 聊天記錄等大型資料檔案
+*.txt
+
+# 其他 skills（只推送 dd_investment_mindset）
+.agents/skills/brainstorming/
+.agents/skills/clean-code/
+.agents/skills/improve-codebase-architecture/
+.agents/skills/powershell-windows/
+.agents/skills/production-code-audit/
+.agents/skills/prompt-engineering/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
